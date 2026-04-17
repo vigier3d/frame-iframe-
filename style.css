@@ -1,0 +1,48 @@
+<!-- ========================= -->
+<!-- ARQUIVO: style.css       -->
+<!-- Estilo moderno e simples -->
+<!-- ========================= -->
+body {
+    margin: 0; /* Remove margens padrão */
+    font-family: Arial, sans-serif; /* Fonte padrão */
+    background: #f4f4f4; /* Cor de fundo */
+}
+
+nav {
+    background: #222; /* Fundo escuro */
+    padding: 10px; /* Espaçamento interno */
+}
+
+nav ul {
+    list-style: none; /* Remove marcadores */
+    display: flex; /* Alinha horizontal */
+    justify-content: center; /* Centraliza */
+    padding: 0; /* Remove padding */
+}
+
+nav li {
+    margin: 0 10px; /* Espaçamento entre itens */
+}
+
+nav button {
+    background: #00aaff; /* Cor do botão */
+    border: none; /* Remove borda */
+    padding: 10px 20px; /* Espaçamento interno */
+    color: white; /* Cor do texto */
+    cursor: pointer; /* Cursor de clique */
+    border-radius: 5px; /* Bordas arredondadas */
+}
+
+nav button:hover {
+    background: #0088cc; /* Cor ao passar o mouse */
+}
+
+main {
+    padding: 10px; /* Espaçamento */
+}
+
+iframe {
+    width: 100%; /* Ocupa toda largura */
+    height: 80vh; /* Altura relativa */
+    border-radius: 10px; /* Bordas arredondadas */
+}

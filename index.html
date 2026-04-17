@@ -1,0 +1,34 @@
+<!-- ========================= -->
+<!-- ARQUIVO: index.html      -->
+<!-- Página principal com menu -->
+<!-- ========================= -->
+<!DOCTYPE html> <!-- Define o tipo do documento HTML5 -->
+<html lang="pt-br"> <!-- Define o idioma da página -->
+<head>
+    <meta charset="UTF-8"> <!-- Suporte a acentos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividade -->
+    <title>Aula Web - Frames com Iframes</title> <!-- Título da página -->
+
+    <link rel="stylesheet" href="style.css"> <!-- Importa o CSS -->
+</head>
+<body>
+
+    <!-- MENU SUPERIOR -->
+    <nav>
+        <ul>
+            <!-- Cada botão chama uma função JS -->
+            <li><button onclick="carregarPagina('carros.html')">Carros</button></li>
+            <li><button onclick="carregarPagina('bikes.html')">Bikes</button></li>
+            <li><button onclick="carregarPagina('motos.html')">Motos</button></li>
+        </ul>
+    </nav>
+
+    <!-- ÁREA PRINCIPAL (FRAME) -->
+    <main>
+        <!-- Iframe onde as páginas serão carregadas -->
+        <iframe id="framePrincipal" src="" frameborder="0"></iframe>
+    </main>
+
+    <script src="script.js"></script> <!-- Importa JS -->
+</body>
+</html>
